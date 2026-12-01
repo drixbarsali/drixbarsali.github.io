@@ -4,5 +4,5 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://drixbarsali.github.io/sitemap.xml
+Sitemap: https://adrianobarsali.com/sitemap.xml
 
